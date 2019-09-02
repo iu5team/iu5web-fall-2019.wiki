@@ -10,7 +10,6 @@
 ## CmapTools
 
 * [Официальный сайт](http://cmap.ihmc.us)
-* [Дистрибутив](http://cmap.ihmc.us/download)
 * [Русскоязычное руководство](https://ugapanyuk.github.io/data/itmo366.pdf)
 
 ## Дополнительно
